@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+SQLAlchemy
+pymysql
+pandas
+numpy
+yfinance
+pydantic
+python-dotenv
